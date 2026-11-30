@@ -26,8 +26,8 @@ export const ludi: Ludus[] = [
     status: 'WIP',
     video:'',
   },
-  { id: 1, nomen: 'Polcompass', imago: 'Polcompass.png', ruta: '/ludielectronici/1', categoria: '', dies: '', technica: '' },
-  { id: 2, nomen: 'Portadas', imago: 'portadasunrojavue.png', ruta: '/ludielectronici/2', categoria: '', dies: '', technica: '' },
+  { id: 1, nomen: 'Polcompass', imago: 'Polcompass.png', ruta: '/ludielectronici/1', categoria: '', dies: '' },
+  { id: 2, nomen: 'Portadas', imago: 'portadasunrojavue.png', ruta: '/ludielectronici/2', categoria: '', dies: ''  },
 ];
 
 // Las rutas /ludielectronici/0, /1 y /2 están en el router:
