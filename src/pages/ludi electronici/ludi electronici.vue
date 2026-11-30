@@ -2,11 +2,8 @@
 import Carrousel from '@/components/ui/carrousel/Carrousel.vue';
 import { ludi } from '@/lib/dataludi';
 
-// Las imágenes que muestra el carrusel salen de dataludi.ts…
 const imaginum = ludi.map(l => l.imago);
 
-// …y cada imagen enlaza a la ruta de su juego según dataludi.ts
-// (los juegos sin `ruta` definida enlazan a '/')
 const enlaces = Object.fromEntries(
   ludi.map(l => [l.imago, l.ruta ?? '/']),
 );
@@ -20,8 +17,7 @@ const enlaces = Object.fromEntries(
 
     <h1 class="text-3xl font-bold">Ludi Electronici</h1>
 
-    <!-- Imágenes dinámicas de dataludi.ts; cada una enlaza a su id.
-         Una imagen sin entrada en los datos no navega ("si no, no") -->
+  
     <Carrousel
       basePath="/imagines/videojuegos"
       :photos="imaginum"
