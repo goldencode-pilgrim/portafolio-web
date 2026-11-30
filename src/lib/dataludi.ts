@@ -26,9 +26,26 @@ export const ludi: Ludus[] = [
     status: 'WIP',
     video:'',
   },
-  { id: 1, nomen: 'Polcompass', imago: 'Polcompass.png', ruta: '/ludielectronici/1', categoria: '', dies: '' },
-  { id: 2, nomen: 'Portadas', imago: 'portadasunrojavue.png', ruta: '/ludielectronici/2', categoria: '', dies: ''  },
+  {
+    id: 1,
+    nomen: 'Polcompball',
+    imago: 'Polcompass.png',
+    ruta: '/ludielectronici/1',
+    categoria: 'JRPG y puzzle',
+    dies: '2023-',
+    status: 'WIP',
+    video:'',
+  },
+  {
+    id: 2,
+    nomen: 'Sunroja & Lunablack',
+    imago: 'portadasunrojavue.png',
+    ruta: '/ludielectronici/2',
+    categoria: 'JRPG y hack and slash.',
+    dies: '2019-',
+    status: 'WIP',
+    video:'',
+  },
 ];
 
-// Las rutas /ludielectronici/0, /1 y /2 están en el router:
-// 0 → de consilio (F&D-DANA), 1 → deconsiliopolcompball, 2 → deconsilios&l.
+

@@ -4,7 +4,9 @@ import { delineationes } from '@/lib/delineationes';
 
 
 <template>
-  <div class="bg-gray-300 min-h-full w-full font-sans text-center p-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+  <div class="relative isolate bg-gray-300 min-h-full w-full font-sans text-center p-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+    <!-- Imagen de fondo: capa intermedia, baja con el scroll y queda detrás de las teselas -->
+    <img class="absolute inset-0 -z-10 w-full h-full object-cover opacity-19 pointer-events-none" src="/imagines/delineationes/Bgdelineationes.jpeg" alt=""/>
     <RouterLink
       v-for="delineatio in delineationes"
       :key="delineatio.id"

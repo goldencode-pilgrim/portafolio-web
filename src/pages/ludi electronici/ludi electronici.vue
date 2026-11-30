@@ -14,8 +14,10 @@ const enlaces = Object.fromEntries(
 
 
 <template>
-  <!-- Fondo de un solo color y sin scroll: h-full + overflow-hidden -->
-  <div class="h-full w-full overflow-hidden bg-violet-950 text-white font-sans flex flex-col items-center justify-center gap-6 p-6 text-center">
+
+  <div class=" relative isolate h-full w-full overflow-hidden bg-violet-950 text-white font-sans flex flex-col items-center justify-center gap-6 p-6 text-center">
+   <img class="absolute inset-0 -z-10 w-full h-full object-cover opacity-19 pointer-events-none" src="/imagines/videojuegos/Bgludielectronici.jpeg" alt=""/>
+
     <h1 class="text-3xl font-bold">Ludi Electronici</h1>
 
     <!-- Imágenes dinámicas de dataludi.ts; cada una enlaza a su id.

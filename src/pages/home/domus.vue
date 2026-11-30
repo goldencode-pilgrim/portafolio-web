@@ -4,10 +4,10 @@
 
 <template>
    <div class="relative isolate overflow-hidden min-h-screen w-full bg-linear-to-b from-amber-300 via-amber-800 to-violet-900 text-white font-sans text-center flex flex-col">
-    <!-- Imagen de fondo: capa intermedia, siempre detrás del contenido -->
+
     <img class="absolute inset-0 -z-10 object-cover opacity-17 pointer-events-none" src="/imagines/domus/fondodomus.jpg"/>
 
-    <!-- Título: banda superior, centrado y grande (como la referencia) -->
+    
     <img
       class="mx-auto mt-9 mb-6 w-11/12 max-w-6xl"
       src="/imagines/domus/títulodomusvue.png"

@@ -4,7 +4,9 @@ import { pelliculae } from '@/lib/pelliculae';
 
 
 <template>
-  <div class="bg-gray-900 min-h-full w-full font-sans text-center p-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+  <div class=" relative isolate bg-gray-900 min-h-full w-full font-sans text-center p-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+    <img class="absolute inset-0 -z-10 w-full h-full object-cover opacity-19 pointer-events-none" src="/imagines/pelicula/Bgpelicula.jpeg" alt=""/>
+
     <RouterLink
       v-for="pellicula in pelliculae"
       :key="pellicula.id"
