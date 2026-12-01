@@ -17,6 +17,12 @@
             Informatio
           </RouterLink>
           <RouterLink
+            to="/ludielectronici/2/personae"
+            active-class="font-bold underline"
+          >
+            Personae
+          </RouterLink>
+          <RouterLink
             to="/ludielectronici/collectione"
             class="px-4 py-1.5 rounded-md bg-red-700 hover:bg-red-600 transition-colors"
           >

@@ -13,6 +13,10 @@ import LayaoutPolcompball from "@/pages/ludi electronici/polcompball/Layaoutpolc
 import DeConsilioPolcompball from "@/pages/ludi electronici/polcompball/de consiliopolcompball.vue";
 import LayaoutSandL from "@/pages/ludi electronici/Sunroja & Lunablack/Layaouts&l.vue";
 import DeConsilioSandL from "@/pages/ludi electronici/Sunroja & Lunablack/deconsilios&l.vue";
+import PilaePoliticae from "@/pages/ludi electronici/polcompball/pilae politicae.vue";
+import PilaPolitica from "@/pages/ludi electronici/polcompball/pĭlapolitica.vue";
+import PersonaeSl from "@/pages/ludi electronici/Sunroja & Lunablack/personaes&l.vue";
+import PersonaSr from "@/pages/ludi electronici/Sunroja & Lunablack/personas&r.vue";
 import Layaoutludici from "@/pages/ludi electronici/fidesetdesperatioDANA/Layaoutludici.vue";
 import DeConsilio from "@/pages/ludi electronici/fidesetdesperatioDANA/de consilio.vue";
 import Personae from "@/pages/ludi electronici/fidesetdesperatioDANA/personae.vue";
@@ -123,6 +127,16 @@ export const router = createRouter({
               name: 'informatio-pcb',
               component: DeConsilioPolcompball
             },
+            {
+              path: 'pilae',
+              name: 'pilae',
+              component: PilaePoliticae
+            },
+            {
+              path: 'pilae:id',
+              name: 'pila',
+              component: PilaPolitica
+            },
           ]
         },
         {
@@ -133,6 +147,16 @@ export const router = createRouter({
               path: '',
               name: 'informatio-sl',
               component: DeConsilioSandL
+            },
+            {
+              path: 'personae',
+              name: 'personae-sl',
+              component: PersonaeSl
+            },
+            {
+              path: 'personae:id',
+              name: 'persona-sl',
+              component: PersonaSr
             },
           ]
         },
