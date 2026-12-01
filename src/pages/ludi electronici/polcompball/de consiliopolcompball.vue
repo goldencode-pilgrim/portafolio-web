@@ -24,7 +24,7 @@
 
     <iframe
       class="w-full max-w-2xl aspect-video border-4 border-black"
-      src="https://youtu.be/So9BLjadqqc?si=6KvMxcTlK25uxInQ"
+      src="https://www.youtube.com/embed/uMXAkJy1SVU"
       title="Polcompball"
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
       allowfullscreen
