@@ -13,10 +13,10 @@ export interface Persona {
 }
 
 export const personae: Persona[] = [
-  { id: 0, nomen: 'Víctor',imago: 'Victor.png', descriptione: 'El protagonista de la historia, un joven valiente y decidido.', citatio: 'La esperanza es lo último que se pierde.' },
-  { id: 1, nomen: 'David', imago: 'David.png', descriptione: 'Un amigo de Victor, siempre presente para apoyarlo.', citatio: 'La amistad es el mejor refugio en los tiempos difíciles.' },
-  { id: 2, nomen: 'Tonina', imago: 'Tonina.png', descriptione: 'Una figura misteriosa que aparece en momentos cruciales.', citatio: 'La verdad a menudo es más compleja de lo que parece.' },
-  { id: 3, nomen: 'Amparo', imago: 'Amparo.png', descriptione: 'La voz de la razón en medio del caos.', citatio: 'La sabiduría viene con la experiencia.' },
+  { id: 0, nomen: 'Víctor',imago: 'Victor.png', descriptione: 'Un joven cura tradicional, dado a la intelectualidad y en busca de salvar a las almas. Sin embargo lucha con su curiositas, cólera y dificultad para las relaciones sociales.', citatio: 'Sólo Dios es soberano.' },
+  { id: 1, nomen: 'David', imago: 'David.png', descriptione: 'Un joven polícia que lucha por la justicia y por la patria a menoscabo de su concordia con sus compañeros tibios o corruptos. Es reservado y le cuesta llevarse bien con los demás.', citatio: 'La justicia debe triunfar por el bien de España.' },
+  { id: 2, nomen: 'Tonina/Antonio', imago: 'Tonina.png', descriptione: 'Un joven con disforia sexual que lucha por encontrar su identidad y buscar su propósito. Posee un gran potencial y destreza en las inginerías pero su caos no le deja desarrollarse.', citatio: 'Cada persona tiene un camino único que recorrer, yo quiero elegir el mío.' },
+  { id: 3, nomen: 'Amparo', imago: 'Amparo.png', descriptione: 'Una enfermera de mediana edad enfocada en su comunidad, aunque en ocasiones sea por razones narcicistas. Apoya cualquier idea política del momento, rechazando a los que no piensan como ella por ser "fachas".', citatio: 'No podemos estar en paz como sociedad, sin igualdad y compresión.' },
 ];
 
 // Esquema básico sin datos reales todavía: añade `imago`, `descriptione`
