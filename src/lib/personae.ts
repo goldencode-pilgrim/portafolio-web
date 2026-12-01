@@ -13,10 +13,10 @@ export interface Persona {
 }
 
 export const personae: Persona[] = [
-  { id: 0, nomen: 'Dana' },
-  { id: 1, nomen: 'Fides' },
-  { id: 2, nomen: 'Desperatio' },
-  { id: 3, nomen: 'Spes' },
+  { id: 0, nomen: 'Víctor',imago: 'Victor.png', descriptione: 'El protagonista de la historia, un joven valiente y decidido.', citatio: 'La esperanza es lo último que se pierde.' },
+  { id: 1, nomen: 'David', imago: 'David.png', descriptione: 'Un amigo de Victor, siempre presente para apoyarlo.', citatio: 'La amistad es el mejor refugio en los tiempos difíciles.' },
+  { id: 2, nomen: 'Tonina', imago: 'Tonina.png', descriptione: 'Una figura misteriosa que aparece en momentos cruciales.', citatio: 'La verdad a menudo es más compleja de lo que parece.' },
+  { id: 3, nomen: 'Amparo', imago: 'Amparo.png', descriptione: 'La voz de la razón en medio del caos.', citatio: 'La sabiduría viene con la experiencia.' },
 ];
 
 // Esquema básico sin datos reales todavía: añade `imago`, `descriptione`
