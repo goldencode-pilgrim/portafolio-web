@@ -1,29 +1,13 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import { personaeSl } from '@/lib/personaessunrojal';
+import { usePaginacion } from '@/composables/usePaginacion';
 
 const router = useRouter();
 
-// Sistema de paginación (como en la Colectione de Simpsons):
-// 4 personajes por página, botones Anterior / numerados / Siguiente.
-const inPagina = 4;
-const nuncPaginae = ref(1);
-const totalPaginae = Math.ceil(personaeSl.length / inPagina);
-
-const listaPersonaSl = computed(() => {
-  const inicio = (nuncPaginae.value - 1) * inPagina;
-  const fin = inicio + inPagina;
-  return personaeSl.slice(inicio, fin);
-});
-
-const ireAdPaginam = (pagina: number) => {
-  if (pagina >= 1 && pagina <= totalPaginae) {
-    nuncPaginae.value = pagina;
-  }
-};
-
-const paginaNumeri: number[] = [...Array(totalPaginae)].map((_, i) => i + 1);
+// Paginación: 4 personajes por página (lógica en el composable)
+const { nuncPaginae, totalPaginae, lista: listaPersonaSl, ireAdPaginam, paginaNumeri }
+  = usePaginacion(() => personaeSl);
 </script>
 
 

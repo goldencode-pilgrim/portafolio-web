@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import { computed, ref, watchEffect } from 'vue';
+import { computed, ref } from 'vue';
 import { useRoute } from 'vue-router';
-import { pelliculae, idDeYouTube, disponibleEnYouTube, embedDeYouTube } from '@/lib/pelliculae';
+import { pelliculae, embedDeYouTube } from '@/lib/pelliculae';
+import { useYouTube } from '@/composables/useYouTube';
 
 const route = useRoute();
 const zoom = ref(false);
@@ -12,13 +13,7 @@ const pellicula = computed(() =>
 
 // ¿La obra de esta ficha está disponible en YouTube?
 // Si está caída (o mientras se comprueba) se usa el vídeo local.
-const enYouTube = ref(false);
-
-watchEffect(async () => {
-  enYouTube.value = false;
-  const url = pellicula.value?.url;
-  if (url) enYouTube.value = await disponibleEnYouTube(idDeYouTube(url));
-});
+const { disponible: enYouTube, embed } = useYouTube(() => pellicula.value?.url);
 </script>
 
 
@@ -29,7 +24,7 @@ watchEffect(async () => {
       <iframe 
         v-if="pellicula.url" 
         class="w-full max-w-xl aspect-video rounded-md border border-black"
-        :src="embedDeYouTube(idDeYouTube(pellicula.url))"
+        :src="embed"
         :title="pellicula.titulo"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         allowfullscreen
