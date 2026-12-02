@@ -27,18 +27,18 @@ export const profilum = {
   imago: '/imagines/maici/logo.png',
   nomen: 'Golden the pilgrim',
   titulus: '@gnoseologywithgolden',
-  bio: 'Artes visuales 2D 🎨✍🏻 y artes interactivas digitales 🎮 | 🇪🇸 |ESP/ENG | ✝️🇻🇦 | Multifandom | WIP',
+  bio: 'Artes visuales 2D y narrativas 🎨✍🏻 y artes interactivas digitales 🎮 | 🇪🇸 |ESP/ENG | ✝️🇻🇦 | Multifandom | WIP',
   citatio: 'Sólo la Belleza de la Cruz nos salvará, no las ideologías.',
 };
 
 export const nexus: Nexus[] = [
-  { id: 0, nomen: 'Golden the pilgrim', url: 'https://x.com/goldenthpilgrim/status/2101242502623748226', caput: 'Mis RRSS', color: 'bg-linear-to-r from-black via-gray-500 to-white text-white', icono: 'simple-icons:x' },
+  // { id: 0, nomen: 'Golden the pilgrim', url: 'https://x.com/goldenthpilgrim/status/2101242502623748226', color: 'bg-linear-to-r from-black via-gray-500 to-white text-white', icono: 'simple-icons:x' },
   {
     id: 1,
     nomen: 'Bluesky',
     url: 'https://bsky.app/profile/goldenpilgrimarts.bsky.social/post/3mw4n6ayjpv2g',
     color: 'bg-linear-to-r from-blue-900 via-blue-500 to-white text-white',
-    icono: 'simple-icons:bluesky',
+    icono: 'simple-icons:bluesky', caput: 'Mis RRSS'
   },
   {
     id: 2,

@@ -19,8 +19,8 @@ const sectiones: Sectio[] = [
 </script>
 
 <template>
-    <div class="flex h-screen">
-      <nav class="w-48 shrink-0 bg-indigo-900 border-4 border-black text-white flex flex-col items-stretch gap-2.5 p-2 overflow-y-auto">
+    <div class="flex flex-col h-screen md:flex-row">
+      <nav class="w-full shrink-0 bg-indigo-900 border-4 border-black text-white flex flex-row items-center justify-between gap-4 p-3 flex-wrap md:w-48 md:flex-col md:items-stretch md:gap-2.5 md:p-2 md:overflow-y-auto">
         <RouterLink
           to="/"
           title="Domus"
