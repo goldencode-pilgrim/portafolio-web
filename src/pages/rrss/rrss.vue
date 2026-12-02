@@ -4,12 +4,12 @@ import { nexus, profilum } from '@/lib/rrss';
 
 
 <template>
-  <!-- Página tipo Linktree -->
+ 
   <div class="bg-gray-200 min-h-full text-black">
     <div class="max-w-md mx-auto px-4 py-10 flex flex-col items-center gap-3 text-center">
       <!-- Avatar provisional: inicial -->
       <div class="w-24 h-24 rounded-full bg-black text-white flex items-center justify-center text-4xl font-bold border-4 border-white shadow-md">
-        G
+        <img :src="profilum.imago" :alt="profilum.nomen" class="w-full h-full object-cover rounded-full">
       </div>
 
       <h1 class="text-xl font-bold mt-2">{{ profilum.nomen }}</h1>
