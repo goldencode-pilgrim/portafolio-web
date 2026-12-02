@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { nexus, profilum,fundus } from '@/lib/rrss';
+import { Icon } from '@iconify/vue';
 </script>
 
 
@@ -25,8 +26,22 @@ import { nexus, profilum,fundus } from '@/lib/rrss';
             :href="nexusItem.url"
             target="_blank"
             rel="noopener noreferrer"
-            :class="`block w-full ${nexusItem.color || 'bg-gray-200'} border border-gray-300 rounded-lg px-4 py-3 shadow-sm hover:bg-gray-50 hover:scale-[1.02] transition text-center`"
+            :class="`relative block w-full ${nexusItem.color || 'bg-gray-200'} border border-gray-300 rounded-lg px-4 py-3 shadow-sm hover:bg-gray-50 hover:scale-[1.02] transition text-center`"
           >
+            <!-- Icono de la plataforma en la esquina izquierda -->
+            <img
+              v-if="nexusItem.iconoImagen"
+              :src="nexusItem.iconoImagen"
+              class="absolute left-3 top-1/2 -translate-y-1/2 size-6 rounded-md"
+              alt=""
+              aria-hidden="true"
+            />
+            <Icon
+              v-else-if="nexusItem.icono"
+              :icon="nexusItem.icono"
+              class="absolute left-3 top-1/2 -translate-y-1/2 size-5 text-white"
+              aria-hidden="true"
+            />
             <span class="font-medium">{{ nexusItem.nomen }}</span>
             <span
               v-if="nexusItem.descriptio"
