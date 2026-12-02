@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import { useRoute } from 'vue-router';
-import { personaeSl } from '@/lib/personaessl';
+import { personaeSl } from '@/lib/personaessunrojal';
 
 const route = useRoute();
 

@@ -6,8 +6,8 @@ import { pilae } from '@/lib/pilae';
 const router = useRouter();
 
 // Sistema de paginación (como en la Colectione de Simpsons):
-// 6 personajes por página, botones Anterior / numerados / Siguiente.
-const inPagina = 6;
+// 4 personajes por página, botones Anterior / numerados / Siguiente.
+const inPagina = 4;
 const nuncPaginae = ref(1);
 const totalPaginae = Math.ceil(pilae.length / inPagina);
 

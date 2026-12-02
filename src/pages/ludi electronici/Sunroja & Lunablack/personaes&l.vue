@@ -1,13 +1,13 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
 import { useRouter } from 'vue-router';
-import { personaeSl } from '@/lib/personaessl';
+import { personaeSl } from '@/lib/personaessunrojal';
 
 const router = useRouter();
 
 // Sistema de paginación (como en la Colectione de Simpsons):
-// 6 personajes por página, botones Anterior / numerados / Siguiente.
-const inPagina = 6;
+// 4 personajes por página, botones Anterior / numerados / Siguiente.
+const inPagina = 4;
 const nuncPaginae = ref(1);
 const totalPaginae = Math.ceil(personaeSl.length / inPagina);
 
