@@ -4,22 +4,18 @@
 
 
 <template>
-  <!-- Título centrado arriba, textos centrados y captura centrada con borde negro
-       (maquetación de la referencia), con separación proporcional entre elementos -->
+
   <div class="flex flex-col items-center w-full max-w-5xl md:mx-auto my-8 gap-6 px-5 text-white">
     <h1 class="font-bold text-3xl lg:text-5xl text-center">
       De consilio — Sunroja &amp; Lunablack
     </h1>
 
     <p class="text-base lg:text-lg">
-      Aquí irá la presentación del proyecto: de qué trata, cómo se juega y
-      qué lo hace especial. Sustituye este texto por la información real
-      cuando la tengas.
+     Con apenas trece años y marcado por un entorno familiar disfuncional, Nebo se ve obligado a luchar por la salvación de su mundo. Sin embargo, pronto descubrirá que sus verdaderos demonios no lo acechan desde fuera, sino desde sus adentros. Para cumplir su misión, deberá unir fuerzas con un pintoresco grupo de aliados cuyas heridas mentales y emocionales son tan profundas como las suyas. En estas frágiles vasijas de barro descansa la última esperanza de la humanidad: almas rotas llamadas a desempeñar un papel crucial en el gran esquema de las energías universales.
     </p>
 
     <p class="text-base lg:text-lg">
-      También puedes añadir los créditos del equipo, las herramientas
-      utilizadas y enlaces relevantes (descarga, vídeo, etc.).
+     
     </p>
 
     <!-- Captura del juego con borde negro -->
