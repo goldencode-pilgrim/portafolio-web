@@ -5,7 +5,7 @@ import { nexus, profilum,fundus } from '@/lib/rrss';
 
 <template>
  
-  <div class="relative isolate bg-linear-to-b from-amber-500 via-amber-800 to-violet-900 min-h-full text-black">
+  <div class="relative isolate bg-linear-to-b from-amber-500 via-amber-800 to-violet-900 min-h-full text-white">
     <img class="absolute inset-0 -z-10 w-full h-full object-cover opacity-45 pointer-events-none" :src="fundus.imago" :alt="fundus.alt"/>
     <div class="max-w-md mx-auto px-4 py-10 flex flex-col items-center gap-3 text-center">
       <div class="w-24 h-24 rounded-full bg-black text-white flex items-center justify-center text-4xl font-bold border-4 border-white shadow-md">
